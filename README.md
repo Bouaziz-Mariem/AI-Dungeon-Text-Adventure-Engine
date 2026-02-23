@@ -10,7 +10,7 @@ A text-based RPG where an AI game master generates storylines, NPC dialogue, and
 - Inventory system, combat with probability-based outcomes
 - Save/load game state with JSON serialization
 
-**Skills to Learn:**
+**Mastered Skills:**
 - Natural language processing basics (tokenization, parsing, intent recognition)
 - Procedural content generation
 - State machines for game AI
