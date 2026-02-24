@@ -1,9 +1,5 @@
-<<<<<<< HEAD
-"# AI-Dungeon-Text-Adventure-Engine"
-=======
-## AI Dungeon Text Adventure Engine
->>>>>>> a346773 (Project_1)
 
+"# AI-Dungeon-Text-Adventure-Engine"
 A text-based RPG where an AI game master generates storylines, NPC dialogue, and world events using procedural generation and NLP techniques.
 
 **Features:**
@@ -14,11 +10,7 @@ A text-based RPG where an AI game master generates storylines, NPC dialogue, and
 - Inventory system, combat with probability-based outcomes
 - Save/load game state with JSON serialization
 
-<<<<<<< HEAD
 **Mastered Skills:**
-=======
-**Skills to Learn:**
->>>>>>> a346773 (Project_1)
 - Natural language processing basics (tokenization, parsing, intent recognition)
 - Procedural content generation
 - State machines for game AI
