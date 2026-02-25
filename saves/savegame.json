@@ -1,0 +1,275 @@
+{
+  "player": {
+    "name": "TestHero",
+    "health": 99,
+    "max_health": 100,
+    "attack_power": 10,
+    "inventory": [
+      {
+        "name": "Iron Shield",
+        "description": "Dented but sturdy.",
+        "item_type": "weapon",
+        "effect": {
+          "defense": 5
+        },
+        "value": 12
+      }
+    ],
+    "current_room_id": "room_6"
+  },
+  "world": {
+    "room_0": {
+      "room_id": "room_0",
+      "name": "Underground Lake",
+      "description": "Still black water stretches into unseen darkness.",
+      "exits": {
+        "south": "room_6",
+        "west": "room_3",
+        "north": "room_6"
+      },
+      "items": [],
+      "npcs": [
+        {
+          "name": "Shadow Knight",
+          "description": "A towering figure in black armor, silent and menacing.",
+          "personality": "hostile",
+          "dialogue": {
+            "neutral": [
+              "...",
+              "You should not be here."
+            ],
+            "friendly": [
+              "Perhaps... you are worthy.",
+              "I will let you pass."
+            ],
+            "hostile": [
+              "Draw your weapon.",
+              "Your journey ends here."
+            ]
+          },
+          "state": "hostile",
+          "health": 50,
+          "max_health": 30,
+          "attack_power": 12
+        }
+      ]
+    },
+    "room_1": {
+      "room_id": "room_1",
+      "name": "Forest Clearing",
+      "description": "Sunlight filters through the canopy onto soft moss.",
+      "exits": {
+        "east": "room_4",
+        "north": "room_2"
+      },
+      "items": [
+        {
+          "name": "Iron Shield",
+          "description": "Dented but sturdy.",
+          "item_type": "weapon",
+          "effect": {
+            "defense": 5
+          },
+          "value": 12
+        },
+        {
+          "name": "Torch",
+          "description": "A wooden torch soaked in oil.",
+          "item_type": "misc",
+          "effect": {},
+          "value": 3
+        }
+      ],
+      "npcs": []
+    },
+    "room_2": {
+      "room_id": "room_2",
+      "name": "Dark Cave",
+      "description": "A damp cave with dripping walls and an echo that never ends.",
+      "exits": {
+        "north": "room_7",
+        "west": "room_5",
+        "east": "room_6",
+        "south": "room_1"
+      },
+      "items": [
+        {
+          "name": "Battle Axe",
+          "description": "A heavy axe with a chipped edge.",
+          "item_type": "weapon",
+          "effect": {
+            "damage": 12
+          },
+          "value": 20
+        },
+        {
+          "name": "Skeleton Key",
+          "description": "An ancient key that might open something.",
+          "item_type": "key",
+          "effect": {},
+          "value": 25
+        }
+      ],
+      "npcs": []
+    },
+    "room_3": {
+      "room_id": "room_3",
+      "name": "Crumbling Tower",
+      "description": "Spiral stairs wind upward through cracked stone walls.",
+      "exits": {
+        "east": "room_0",
+        "north": "room_4",
+        "west": "room_7"
+      },
+      "items": [
+        {
+          "name": "Leather Boots",
+          "description": "Worn boots that still have some life.",
+          "item_type": "misc",
+          "effect": {},
+          "value": 5
+        }
+      ],
+      "npcs": [
+        {
+          "name": "Wandering Merchant",
+          "description": "A cheerful trader with a heavy pack and a wide grin.",
+          "personality": "friendly",
+          "dialogue": {
+            "neutral": [
+              "Looking to trade?",
+              "I've got wares if you've got coin."
+            ],
+            "friendly": [
+              "For you, a special price!",
+              "Always good to see a friend."
+            ],
+            "hostile": [
+              "I don't deal with the likes of you.",
+              "Stay away from my goods!"
+            ]
+          },
+          "state": "friendly",
+          "health": 25,
+          "max_health": 30,
+          "attack_power": 3
+        }
+      ]
+    },
+    "room_4": {
+      "room_id": "room_4",
+      "name": "River Bank",
+      "description": "A gentle river flows past smooth stones and tall reeds.",
+      "exits": {
+        "south": "room_3",
+        "west": "room_1"
+      },
+      "items": [
+        {
+          "name": "Gold Ring",
+          "description": "A simple gold band \u2014 could be valuable.",
+          "item_type": "misc",
+          "effect": {},
+          "value": 30
+        }
+      ],
+      "npcs": []
+    },
+    "room_5": {
+      "room_id": "room_5",
+      "name": "Overgrown Courtyard",
+      "description": "Vines reclaim what was once a noble garden.",
+      "exits": {
+        "east": "room_2",
+        "west": "room_6"
+      },
+      "items": [
+        {
+          "name": "Healing Herb",
+          "description": "A fragrant green leaf with restorative properties.",
+          "item_type": "potion",
+          "effect": {
+            "heal": 10
+          },
+          "value": 4
+        }
+      ],
+      "npcs": []
+    },
+    "room_6": {
+      "room_id": "room_6",
+      "name": "Frozen Cavern",
+      "description": "Ice crystals coat every surface, refracting dim light.",
+      "exits": {
+        "east": "room_5",
+        "north": "room_0",
+        "south": "room_0",
+        "west": "room_2"
+      },
+      "items": [
+        {
+          "name": "Battle Axe",
+          "description": "A heavy axe with a chipped edge.",
+          "item_type": "weapon",
+          "effect": {
+            "damage": 12
+          },
+          "value": 20
+        },
+        {
+          "name": "Torch",
+          "description": "A wooden torch soaked in oil.",
+          "item_type": "misc",
+          "effect": {},
+          "value": 3
+        }
+      ],
+      "npcs": [
+        {
+          "name": "Forest Sprite",
+          "description": "A tiny glowing creature flitting between branches.",
+          "personality": "friendly",
+          "dialogue": {
+            "neutral": [
+              "Teehee! A visitor!",
+              "Don't step on the flowers!"
+            ],
+            "friendly": [
+              "Follow me, I know a secret path!",
+              "Want to see something shiny?"
+            ],
+            "hostile": [
+              "Bad human! Go away!",
+              "The forest rejects you!"
+            ]
+          },
+          "state": "neutral",
+          "health": 2,
+          "max_health": 30,
+          "attack_power": 2
+        }
+      ]
+    },
+    "room_7": {
+      "room_id": "room_7",
+      "name": "Throne Room",
+      "description": "A grand but decayed hall with a cracked marble throne.",
+      "exits": {
+        "south": "room_2",
+        "east": "room_3"
+      },
+      "items": [
+        {
+          "name": "Iron Shield",
+          "description": "Dented but sturdy.",
+          "item_type": "weapon",
+          "effect": {
+            "defense": 5
+          },
+          "value": 12
+        }
+      ],
+      "npcs": []
+    }
+  }
+}
