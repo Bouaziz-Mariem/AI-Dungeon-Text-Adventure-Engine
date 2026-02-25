@@ -1,4 +1,5 @@
-"# AI-Dungeon-Text-Adventure-Engine"
+## AI Dungeon Text Adventure Engine
+
 A text-based RPG where an AI game master generates storylines, NPC dialogue, and world events using procedural generation and NLP techniques.
 
 **Features:**
